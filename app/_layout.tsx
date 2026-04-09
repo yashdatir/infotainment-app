@@ -1,5 +1,3 @@
-// Bike Infotainment System - Phase 3 (Turn-by-turn mock + Calls + Weather)
-
 import React, { useEffect, useRef, useState } from "react";
 import { View, Text, TouchableOpacity, Linking } from "react-native";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
@@ -240,9 +238,3 @@ export default function App() {
     </Tab.Navigator>
   );
 }
-
-// ---------- Phase 3 Implemented ----------
-// ✅ Weather (live)
-// ✅ Turn-by-turn (basic simulation)
-// ✅ Call feature (native dialer)
-// ⏳ Next: Real navigation APIs + Bluetooth + voice assistant
